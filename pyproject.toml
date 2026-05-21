@@ -1,0 +1,16 @@
+[project]
+name = "graph-manipulation-inspector"
+version = "0.1.0"
+description = "A Gradio app that analyzes misleading graph images and redraws fairer approximations."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "gradio>=4.44.0",
+    "matplotlib>=3.8.0",
+    "numpy>=1.26.0",
+    "openai>=1.82.0",
+    "pillow>=10.0.0",
+]
+
+[tool.uv]
+package = false
